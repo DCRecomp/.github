@@ -1,0 +1,42 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "<Nome do Jogo> Recompiled",
+  "repo": "DCRecomp/<NomeDoJogo>Recomp",
+  "inputs": [
+    {
+      "id": "disc",
+      "label": "Your <Nome do Jogo> disc (<regiao> <serial> V<versao>), as GDI, CUE/BIN, CHD or CDI, also inside .zip or .7z.",
+      "role": "game",
+      "formats": [{ "type": "file", "extensions": ["gdi", "cue", "chd", "cdi", "zip", "7z"] }]
+    }
+  ],
+  "prepare": {
+    "program": ["<sigla>-builder.exe"],
+    "args": ["--disc", "{input:disc}", "--out", "{install}/jogo", "--documentos", "--progresso-launcher"],
+    "label": "Recompiling <Nome do Jogo> from your disc",
+    "timeout": 7200,
+    "done": ["{install}/jogo/<NomeDoJogo>/<NomeDoJogo>.exe"],
+    "version": "@VERSAO@",
+    "options": [
+      {
+        "id": "portable_compiler",
+        "label": "Use the portable compiler",
+        "note": "Downloads the official Zig, CMake and Ninja (about 125 MB). Untick it if Visual Studio or its Build Tools are installed.",
+        "os": ["windows"],
+        "args": ["--compilador-portatil"],
+        "default": true
+      }
+    ]
+  },
+  "start": {
+    "program": ["jogo/<NomeDoJogo>/<NomeDoJogo>.exe"]
+  },
+  "saves": ["{documents}/DC-Recomp/<Nome do Jogo>/saves"],
+  "exit_codes": {
+    "0": "ok",
+    "3": "ok",
+    "1": "<Nome do Jogo> stopped with an error. If its data was damaged or removed, use Set Up Again to rebuild it from your disc.",
+    "2": "<Nome do Jogo> was started with options it doesn't accept."
+  }
+}

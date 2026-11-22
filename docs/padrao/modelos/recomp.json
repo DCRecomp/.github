@@ -1,0 +1,28 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "<Nome do Jogo>",
+  "wikidata": "<Qxxxx>",
+  "system": "Dreamcast",
+  "type": "recomp",
+  "original": {
+    "region": "<USA|Europe|Japan>",
+    "revision": "<1.000>",
+    "serial": "<T13001N>"
+  },
+  "project": "<Nome do Jogo> Recompiled",
+  "status": "in-progress",
+  "targets": ["Windows"],
+  "toolchain": "<sigla>-recomp (own SH-4 to C++20 static recompiler)",
+  "approach": "Static recompilation of the SH-4 executable to C++20, with the Dreamcast subsystems replaced one by one by native PC implementations, each validated against the original game running in Flycast.",
+  "maintainers": [
+    { "name": "rodrigo-mendonca", "link": "https://github.com/rodrigo-mendonca" }
+  ],
+  "links": [
+    { "url": "https://github.com/DCRecomp/<NomeDoJogo>Recomp", "label": "Source code" }
+  ],
+  "help": [
+    "Testing full playthroughs on different PCs and controllers"
+  ],
+  "tags": ["sh4", "dreamcast", "static-recompilation", "<genero>"],
+  "notes": "<estado atual em 2-3 frases>. No game data is included."
+}
