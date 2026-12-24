@@ -11,12 +11,22 @@ No game is distributed here. Every project builds locally from a disc the user o
 
 ## Projects
 
-| Project | Game | Platform | State |
-|---|---|---|---|
-| [BlueStingerRecomp](https://github.com/DCRecomp/BlueStingerRecomp) | Blue Stinger (NTSC-U) | Windows x64 | In progress; console layer removed from the product, final validation under way |
-| [HeadHunterRecomp](https://github.com/DCRecomp/HeadHunterRecomp) | Head Hunter | Windows x64 | In progress |
+All three games run on Windows x64 as **pre-releases**. None has been verified from start to finish yet.
 
-Each repository has the current state in its own `STATUS.md`.
+| Project | Game | Latest | Install | State |
+|---|---|---|---|---|
+| [BlueStingerRecomp](https://github.com/DCRecomp/BlueStingerRecomp) | Blue Stinger (NTSC-U) | [![Latest release](https://img.shields.io/github/v/release/DCRecomp/BlueStingerRecomp?include_prereleases&label=release)](https://github.com/DCRecomp/BlueStingerRecomp/releases) | [RecompLauncher](https://recomplauncher.com/game/bluestingerrecomp) | Original and Remastered editions, Vulkan, subtitles in seven languages. Final work towards 1.0 |
+| [HeadHunterRecomp](https://github.com/DCRecomp/HeadHunterRecomp) | Head Hunter (two discs) | [![Latest release](https://img.shields.io/github/v/release/DCRecomp/HeadHunterRecomp?include_prereleases&label=release)](https://github.com/DCRecomp/HeadHunterRecomp/releases) | [RecompLauncher](https://recomplauncher.com/game/headhunterrecomp) | Menus, movies, sound and the first playable area checked; the rest of the campaign is being tested with players |
+| [IllbleedRecomp](https://github.com/DCRecomp/IllbleedRecomp) | Illbleed | [![Latest release](https://img.shields.io/github/v/release/DCRecomp/IllbleedRecomp?include_prereleases&label=release)](https://github.com/DCRecomp/IllbleedRecomp/releases) | [RecompLauncher](https://recomplauncher.com/game/illbleedrecomp) | Boots, plays the opening and reaches the playable area with sound, Vulkan and saves |
+
+You need your own copy of the game disc. Each repository explains the supported disc version and the setup, and keeps its
+current state in `STATUS.md`.
+
+**What comes next:** a 60 FPS option, more languages, Linux support and a full recorded playthrough for all three games, plus
+remastered editions of Head Hunter and Illbleed next to the original ones.
+
+**Found a problem?** Press **F5** in the game to record a report, then open an issue in the repository of that game with the
+version you are using. Nothing is sent automatically.
 
 ## Want to recompile a Dreamcast game?
 
@@ -38,5 +48,9 @@ documentation all help: see the [contributing guide](https://github.com/DCRecomp
 *Em português:* o DCRecomp reúne projetos de recompilação estática de jogos de Dreamcast para PC e ajuda quem quer começar um
 novo. Nenhum jogo é distribuído aqui: cada projeto é compilado localmente a partir do disco do próprio usuário. Issues e pull
 requests podem ser escritos em português ou inglês.
+
+Já dá para testar Blue Stinger, Head Hunter e Illbleed no Windows, em pré-lançamento. Nenhum deles foi conferido do começo ao
+fim ainda. Próximos passos: opção de 60 FPS, mais idiomas, Linux e uma partida completa gravada nos três, além das edições
+remasterizadas de Head Hunter e Illbleed.
 
 DCRecomp is not affiliated with Sega or with any rights holder of the games.
